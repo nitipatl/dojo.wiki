@@ -1,6 +1,7 @@
 | Word 1  | Word 2 | Anagram | 
 | ------- | ------ | ------ |
 | a | a | true |
+| ac | cb | false |
 | ab | ab | true |
 | ab | a | false |
 | abc | acb | true |
